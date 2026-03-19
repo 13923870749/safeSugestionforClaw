@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#0f0f11"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <!-- 背景圆形 -->
+  <circle cx="128" cy="128" r="120" fill="url(#bg)" stroke="#6366f1" stroke-width="4"/>
+  <!-- 盾牌形状 -->
+  <path d="M128 40 L196 68 L196 128 Q196 172 128 210 Q60 172 60 128 L60 68 Z"
+        fill="url(#shield)" opacity="0.9"/>
+  <!-- 盾牌内部高光 -->
+  <path d="M128 55 L185 79 L185 128 Q185 164 128 196 Q71 164 71 128 L71 79 Z"
+        fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <!-- 爪痕装饰 -->
+  <g stroke="white" stroke-width="4" stroke-linecap="round" opacity="0.9">
+    <path d="M108 100 L138 150"/>
+    <path d="M118 95 L148 145"/>
+    <path d="M128 92 L158 142"/>
+  </g>
+  <!-- 锁图标 -->
+  <circle cx="128" cy="148" r="14" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="2.5"/>
+  <rect x="121" y="144" width="14" height="16" rx="2" fill="white" opacity="0.9"/>
+  <path d="M123 144 Q123 134 128 134 Q133 134 133 144" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
